@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chatbots.pages.dev/sitemap.xml

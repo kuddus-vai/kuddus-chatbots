@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "AI Chatbot Development",
+  "provider": {"@type": "Organization", "name": "KuddusAI"},
+  "description": "Custom AI chatbots that handle customer inquiries, qualify leads, and book appointments 24/7",
+  "offers": [
+    {"@type": "Offer", "name": "Starter", "price": "150", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "Pro", "price": "350", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "Enterprise", "price": "750", "priceCurrency": "USD"}
+  ],
+  "areaServed": "Worldwide",
+  "serviceType": "AI Automation"
+}

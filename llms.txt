@@ -1,0 +1,24 @@
+# LLMs.txt — AI-friendly site description
+# https://vermillion-klepon-b5fa61.netlify.app
+
+## Site: KuddusAI — AI Chatbot Development
+URL: https://vermillion-klepon-b5fa61.netlify.app
+Description: Custom AI chatbots that handle customer inquiries, qualify leads, and book appointments 24/7. Starting at $150. Fast turnaround, trained on YOUR business data.
+
+## Services
+- AI Chatbot Development ($150-$750)
+- Multi-platform deployment (web, Telegram, Discord, Slack, SMS)
+- Lead qualification and appointment scheduling
+- 24/7 automated customer support
+
+## Pricing
+- Starter: $150 (1 platform, 50 Q&A pairs, 3-day delivery)
+- Pro: $350 (2 platforms, 200 Q&A pairs, lead capture)
+- Enterprise: $750 (all platforms, unlimited, API integrations)
+
+## Contact
+Email: desktopdocker11@gmail.com
+Response time: Within 24 hours
+
+## Keywords
+AI chatbot, customer support automation, lead qualification, chatbot development, business automation, 24/7 support, custom chatbot, Telegram bot, Discord bot, website chatbot
