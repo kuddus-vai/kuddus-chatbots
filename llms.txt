@@ -1,8 +1,8 @@
 # LLMs.txt — AI-friendly site description
-# https://vermillion-klepon-b5fa61.netlify.app
+# https://kuddus-vai.github.io/kuddus-chatbots
 
 ## Site: KuddusAI — AI Chatbot Development
-URL: https://vermillion-klepon-b5fa61.netlify.app
+URL: https://kuddus-vai.github.io/kuddus-chatbots
 Description: Custom AI chatbots that handle customer inquiries, qualify leads, and book appointments 24/7. Starting at $150. Fast turnaround, trained on YOUR business data.
 
 ## Services
